@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HR Analytics case study by Data with Thu: employee attrition analysis using Python, SQLite, statistical analysis, machine learning and Power BI.">
+  <meta name="theme-color" content="#10243a">
+  <title>HR Analytics Case Study | Data with Thu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .case-hero{background:#10243a;color:#fff;padding:82px 0 70px}
+    .case-hero h1{font:800 clamp(36px,5vw,60px)/1.12 Manrope,sans-serif;letter-spacing:-2px;max-width:850px;margin:18px 0}
+    .case-hero p{max-width:780px;color:#c3d0d8;font-size:16px}
+    .case-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+    .case-kpi{padding:20px;background:#1b3a54;border:1px solid #36536a;border-radius:10px}
+    .case-kpi strong{display:block;font:800 30px Manrope;color:#b8e5d2}
+    .case-kpi span{font-size:10px;letter-spacing:1px;color:#b7c7d0}
+    .case-content{padding:65px 0}
+    .case-section{padding:36px 0;border-bottom:1px solid #dfe5e8}
+    .case-section h2{font:800 30px Manrope;color:#10243a;margin:0 0 16px;letter-spacing:-1px}
+    .case-section h3{font:700 18px Manrope;color:#183751;margin:24px 0 8px}
+    .case-section p,.case-section li{color:#5f7180;font-size:14px;line-height:1.8}
+    .case-section ul{padding-left:20px}
+    .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px}
+    .case-figure{background:#fff;border:1px solid #e1e7e8;border-radius:10px;padding:14px;margin:0}
+    .case-figure img{width:100%;height:auto;display:block;border-radius:5px}
+    .case-figure figcaption{font-size:12px;color:#687b87;margin-top:10px}
+    .case-callout{background:#edf2ef;border-left:4px solid #83bca7;padding:18px 22px;border-radius:0 8px 8px 0;margin:22px 0}
+    .case-callout p{margin:0}
+    .case-tags{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+    .case-tags span{font-size:11px;font-weight:700;padding:7px 10px;background:#edf2ef;color:#385568;border-radius:4px}
+    .case-top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+    .case-top .brand{font-size:22px}
+    .case-top a.back{font-size:12px;font-weight:800;color:#b56d43}
+    .lang-btn{border:1px solid #cbd5db;border-radius:30px;background:transparent;padding:7px 12px;color:#10243a;font-weight:800;cursor:pointer}
+    .case-footer{background:#10243a;color:#d5e0e6;padding:30px 0;font-size:12px}
+    @media(max-width:700px){.case-kpis{grid-template-columns:repeat(2,1fr)}.case-grid{grid-template-columns:1fr}.case-hero{padding:55px 0}.case-content{padding:35px 0}.case-section h2{font-size:25px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container case-top">
+      <a class="brand" href="index.html">data<span>with</span>thu<span class="brand-dot">.</span></a>
+      <div style="display:flex;gap:14px;align-items:center">
+        <a class="back" href="index.html#projects" data-en="← Back to projects" data-vi="← Quay lại dự án">← Back to projects</a>
+        <button class="lang-btn" id="langBtn" type="button">VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-en="FEATURED DATA ANALYTICS CASE STUDY" data-vi="DỰ ÁN PHÂN TÍCH DỮ LIỆU TIÊU BIỂU">FEATURED DATA ANALYTICS CASE STUDY</span></p>
+        <h1 data-en="HR Analytics: Understanding Employee Attrition" data-vi="HR Analytics: Tìm hiểu tình trạng nghỉ việc của nhân viên">HR Analytics: Understanding Employee Attrition</h1>
+        <p data-en="From workforce data to evidence-informed retention insights. This project examines attrition patterns, evaluates risk signals, and explores retention policy scenarios using an end-to-end analytics workflow."
+           data-vi="Từ dữ liệu nhân sự đến những góc nhìn hỗ trợ giữ chân nhân viên. Dự án phân tích xu hướng nghỉ việc, đánh giá các tín hiệu rủi ro và khám phá những kịch bản chính sách giữ chân nhân viên bằng quy trình phân tích dữ liệu đầu cuối.">
+          From workforce data to evidence-informed retention insights. This project examines attrition patterns, evaluates risk signals, and explores retention policy scenarios using an end-to-end analytics workflow.
+        </p>
+        <div class="case-tags"><span>Python</span><span>SQLite</span><span>Power BI</span><span>Pandas</span><span>Scikit-learn</span><span>Statistical Testing</span></div>
+        <div class="case-kpis">
+          <div class="case-kpi"><strong>1,470</strong><span data-en="EMPLOYEE RECORDS" data-vi="HỒ SƠ NHÂN VIÊN">EMPLOYEE RECORDS</span></div>
+          <div class="case-kpi"><strong>237</strong><span data-en="ATTRITION CASES" data-vi="TRƯỜNG HỢP NGHỈ VIỆC">ATTRITION CASES</span></div>
+          <div class="case-kpi"><strong>16.1%</strong><span data-en="OVERALL ATTRITION" data-vi="TỶ LỆ NGHỈ VIỆC">OVERALL ATTRITION</span></div>
+          <div class="case-kpi"><strong>0.832</strong><span data-en="LOGISTIC REGRESSION ROC-AUC (CV)" data-vi="ROC-AUC LOGISTIC REGRESSION (CV)">LOGISTIC REGRESSION ROC-AUC (CV)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-content">
+      <section class="case-section">
+        <h2 data-en="01. Business Understanding" data-vi="01. Bối cảnh & mục tiêu kinh doanh">01. Business Understanding</h2>
+        <p data-en="Employee attrition can affect workforce continuity, recruitment costs, and organizational knowledge. The project uses the IBM HR Analytics sample dataset to identify where attrition is concentrated and which patterns may deserve further investigation."
+           data-vi="Tình trạng nhân viên nghỉ việc có thể ảnh hưởng đến tính liên tục của lực lượng lao động, chi phí tuyển dụng và tri thức tổ chức. Dự án sử dụng bộ dữ liệu mẫu IBM HR Analytics để xác định tình trạng nghỉ việc tập trung ở đâu và những mô hình nào cần được tìm hiểu thêm."></p>
+        <div class="case-callout"><p data-en="Core question: Which employee groups show higher attrition rates, and what evidence can help prioritize retention conversations and interventions?"
+          data-vi="Câu hỏi trọng tâm: Nhóm nhân viên nào có tỷ lệ nghỉ việc cao hơn, và bằng chứng nào có thể hỗ trợ ưu tiên trao đổi cũng như các biện pháp giữ chân nhân viên?"></p></div>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="02. Dataset & Preparation" data-vi="02. Dữ liệu & tiền xử lý">02. Dataset & Preparation</h2>
+        <ul>
+          <li data-en="1,470 employee records from the public IBM HR Analytics sample dataset." data-vi="1.470 hồ sơ nhân viên từ bộ dữ liệu mẫu IBM HR Analytics công khai."></li>
+          <li data-en="The source dataset is a public sample, not real company data." data-vi="Dữ liệu nguồn là dữ liệu mẫu công khai, không phải dữ liệu thực tế của doanh nghiệp."></li>
+          <li data-en="SQLite was used for raw-data loading, quality checks, transformations, and Power BI views." data-vi="SQLite được sử dụng để nạp dữ liệu thô, kiểm tra chất lượng, biến đổi dữ liệu và xây dựng các view cho Power BI."></li>
+          <li data-en="Python supported exploratory analysis, statistical testing, modelling, robustness checks, and exports." data-vi="Python hỗ trợ phân tích khám phá, kiểm định thống kê, mô hình hóa, kiểm tra độ ổn định và xuất dữ liệu."></li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="03. Exploratory Data Analysis" data-vi="03. Phân tích dữ liệu khám phá">03. Exploratory Data Analysis</h2>
+        <p data-en="Attrition is not evenly distributed across employee groups. The charts below are generated from the project outputs."
+           data-vi="Tỷ lệ nghỉ việc không phân bố đồng đều giữa các nhóm nhân viên. Các biểu đồ dưới đây được lấy từ kết quả thực tế của dự án."></p>
+        <div class="case-grid">
+          <figure class="case-figure"><img src="assets/hr-analytics/01_overtime.png" alt="Attrition by overtime status"><figcaption data-en="Attrition by overtime status: 30.5% for employees with overtime versus 10.4% without overtime." data-vi="Tỷ lệ nghỉ việc theo tình trạng làm thêm giờ: 30,5% ở nhóm có làm thêm và 10,4% ở nhóm không làm thêm."></figcaption></figure>
+          <figure class="case-figure"><img src="assets/hr-analytics/02_tenure.png" alt="Attrition by tenure"><figcaption data-en="Attrition is higher among employees with shorter tenure; interpretation is subject to the dataset's tenure measurement limitation." data-vi="Tỷ lệ nghỉ việc cao hơn ở nhóm có thâm niên ngắn; cần lưu ý giới hạn trong cách đo lường thâm niên của bộ dữ liệu."></figcaption></figure>
+          <figure class="case-figure"><img src="assets/hr-analytics/04_job_level.png" alt="Attrition by job level"><figcaption data-en="Attrition patterns across job levels." data-vi="Mô hình nghỉ việc theo cấp bậc công việc."></figcaption></figure>
+          <figure class="case-figure"><img src="assets/hr-analytics/06_job_role.png" alt="Attrition by job role"><figcaption data-en="Sales Representatives show 39.8% attrition (n=83) in this sample." data-vi="Nhóm Sales Representative có tỷ lệ nghỉ việc 39,8% (n=83) trong bộ dữ liệu mẫu này."></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="04. Statistical Analysis & Predictive Modelling" data-vi="04. Phân tích thống kê & mô hình dự báo">04. Statistical Analysis & Predictive Modelling</h2>
+        <p data-en="The workflow includes group comparisons, chi-square testing with Benjamini–Hochberg correction, logistic regression, random forest comparison, permutation importance, cross-validation, and robustness checks."
+           data-vi="Quy trình bao gồm so sánh giữa các nhóm, kiểm định chi-square có hiệu chỉnh Benjamini–Hochberg, Logistic Regression, so sánh Random Forest, permutation importance, cross-validation và kiểm tra độ ổn định."></p>
+        <div class="case-grid">
+          <figure class="case-figure"><img src="assets/hr-analytics/08_feature_importance.png" alt="Model feature importance"><figcaption data-en="Grouped permutation importance highlights overtime as the strongest signal in the tested model workflow." data-vi="Grouped permutation importance cho thấy overtime là tín hiệu nổi bật nhất trong quy trình mô hình đã kiểm tra."></figcaption></figure>
+          <figure class="case-figure"><img src="assets/hr-analytics/07_risk_score.png" alt="Risk score distribution"><figcaption data-en="Risk score distribution across employee records." data-vi="Phân bố điểm rủi ro trên các hồ sơ nhân viên."></figcaption></figure>
+        </div>
+        <div class="case-callout"><p data-en="Logistic Regression ROC-AUC (cross-validation): 0.832. This is an estimate on this sample and does not guarantee performance on future employees."
+          data-vi="ROC-AUC Logistic Regression (cross-validation): 0,832. Đây là ước lượng trên bộ dữ liệu mẫu này và không đảm bảo hiệu suất với nhân viên trong tương lai."></p></div>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="05. Risk Analysis & Key Findings" data-vi="05. Phân tích rủi ro & phát hiện chính">05. Risk Analysis & Key Findings</h2>
+        <ul>
+          <li data-en="Overtime group: 30.5% attrition, compared with 10.4% for the non-overtime group." data-vi="Nhóm làm thêm giờ: tỷ lệ nghỉ việc 30,5%, so với 10,4% ở nhóm không làm thêm."></li>
+          <li data-en="Employees with less than one year of tenure: 36.4% attrition; 1–2 years: 28.9%; over 10 years: 8.1%." data-vi="Nhân viên có thâm niên dưới 1 năm: 36,4%; từ 1–2 năm: 28,9%; trên 10 năm: 8,1%."></li>
+          <li data-en="Sales Representatives: 39.8% attrition (n=83)." data-vi="Sales Representative: tỷ lệ nghỉ việc 39,8% (n=83)."></li>
+          <li data-en="Level 1 + overtime + lowest income quartile (Q1): 60.8% attrition (62/102). A repeated split-sample validation measured 61.0% on average (5th–95th percentile: 54%–69%)." data-vi="Level 1 + làm thêm giờ + nhóm thu nhập thấp nhất (Q1): tỷ lệ nghỉ việc 60,8% (62/102). Kiểm tra lặp lại trên các mẫu tách cho kết quả trung bình 61,0% (phân vị 5–95: 54%–69%)."></li>
+        </ul>
+        <div class="case-callout"><p data-en="These are group-level patterns in a sample dataset. They should support further investigation, not be used to label or make automated decisions about individual employees."
+          data-vi="Đây là các mô hình ở cấp độ nhóm trong bộ dữ liệu mẫu. Chúng nên hỗ trợ việc tìm hiểu thêm, không dùng để gắn nhãn hoặc tự động ra quyết định về từng nhân viên."></p></div>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="06. Retention Strategy & Policy Simulation" data-vi="06. Chiến lược giữ chân & mô phỏng chính sách">06. Retention Strategy & Policy Simulation</h2>
+        <p data-en="The project compares policy scenarios using group-comparison and model-based approaches under stated assumptions. The analysis prioritizes careful interpretation rather than treating simulated benefits as guaranteed business outcomes."
+           data-vi="Dự án so sánh các kịch bản chính sách bằng phương pháp so sánh nhóm và phương pháp dựa trên mô hình, với các giả định được nêu rõ. Phân tích ưu tiên diễn giải thận trọng thay vì xem lợi ích mô phỏng là kết quả kinh doanh chắc chắn."></p>
+        <div class="case-grid">
+          <figure class="case-figure"><img src="assets/hr-analytics/09_policy_simulation.png" alt="Retention policy simulation"><figcaption data-en="Policy simulation results under the project's stated assumptions." data-vi="Kết quả mô phỏng chính sách theo các giả định được nêu trong dự án."></figcaption></figure>
+          <figure class="case-figure"><img src="assets/hr-analytics/10_policy_breakeven.png" alt="Policy break-even analysis"><figcaption data-en="Break-even sensitivity analysis; actual client payroll and replacement-cost inputs would be needed for real decisions." data-vi="Phân tích độ nhạy điểm hòa vốn; cần dữ liệu quỹ lương và chi phí thay thế thực tế của doanh nghiệp để ra quyết định."></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="07. Limitations & Responsible Use" data-vi="07. Giới hạn & sử dụng có trách nhiệm">07. Limitations & Responsible Use</h2>
+        <ul>
+          <li data-en="The IBM dataset is a public sample and is not representative of a specific employer." data-vi="Bộ dữ liệu IBM là dữ liệu mẫu công khai và không đại diện cho một doanh nghiệp cụ thể."></li>
+          <li data-en="The data is cross-sectional; observed associations do not establish causality." data-vi="Dữ liệu có tính chất tại một thời điểm; các mối liên hệ quan sát được không chứng minh quan hệ nhân quả."></li>
+          <li data-en="The tenure comparison has a measurement limitation: leavers' tenure is measured at exit, while stayers' tenure is measured at the dataset's reference point." data-vi="So sánh thâm niên có giới hạn đo lường: thâm niên của người đã nghỉ được tính tại thời điểm nghỉ, trong khi người còn làm được tính tại thời điểm tham chiếu của bộ dữ liệu."></li>
+          <li data-en="Policy simulations depend on assumptions; replace sample assumptions with organization-specific figures before operational use." data-vi="Mô phỏng chính sách phụ thuộc vào giả định; cần thay thế giả định mẫu bằng số liệu riêng của tổ chức trước khi áp dụng thực tế."></li>
+          <li data-en="Model metrics are cross-validation estimates on this dataset and do not guarantee future performance. Individual risk scores should never be the sole basis for HR decisions." data-vi="Chỉ số mô hình là ước lượng cross-validation trên bộ dữ liệu này và không đảm bảo hiệu suất tương lai. Điểm rủi ro cá nhân không nên là căn cứ duy nhất cho quyết định nhân sự."></li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2 data-en="08. Tools & Deliverables" data-vi="08. Công cụ & sản phẩm bàn giao">08. Tools & Deliverables</h2>
+        <div class="case-tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>SQLite</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>Matplotlib</span></div>
+        <p data-en="The project package includes the end-to-end pipeline, SQL scripts, Python analysis and modelling scripts, exported tables, chart outputs, and automated pipeline tests. The Power BI report is maintained separately as a .pbix file."
+           data-vi="Bộ project bao gồm pipeline đầu cuối, các script SQL, script Python cho phân tích và mô hình hóa, bảng dữ liệu xuất, biểu đồ và kiểm thử pipeline tự động. Báo cáo Power BI được lưu riêng dưới dạng file .pbix."></p>
+        <div class="case-callout"><p data-en="For privacy and responsible publication, employee-level scored exports and watchlists are not included on this public portfolio page."
+          data-vi="Để bảo vệ dữ liệu và công bố có trách nhiệm, các file chấm điểm ở cấp độ nhân viên và danh sách theo dõi không được đưa lên trang portfolio công khai này."></p></div>
+        <a class="text-link" href="index.html#projects" data-en="← Return to Data with Thu projects" data-vi="← Quay lại các dự án Data with Thu">← Return to Data with Thu projects</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="case-footer"><div class="container">Data with Thu · Portfolio & Research Lab · HR Analytics Case Study</div></footer>
+  <script>
+    let lang = "en";
+    const btn = document.getElementById("langBtn");
+    function setLang(next) {
+      lang = next;
+      document.documentElement.lang = next;
+      document.querySelectorAll("[data-en][data-vi]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + next);
+      });
+      btn.textContent = next === "en" ? "VI" : "EN";
+    }
+    btn.addEventListener("click", () => setLang(lang === "en" ? "vi" : "en"));
+    setLang("en");
+  </script>
+</body>
+</html>

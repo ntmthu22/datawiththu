@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data with Thu — a bilingual portfolio and research lab exploring data, education, technology and human development.">
+  <meta name="theme-color" content="#10243a">
+  <title>Data with Thu — Portfolio & Research Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Data with Thu home">data<span>with</span>thu<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#areas" data-i18n="navAreas">Research Areas</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#lab" data-i18n="navLab">Research Lab</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <button class="language-toggle" id="languageToggle" aria-label="Switch language">VI</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">PERSONAL PORTFOLIO & RESEARCH LAB</span></p>
+          <h1 data-i18n="heroTitle">Turning data into meaningful insights.</h1>
+          <p class="hero-lead" data-i18n="heroLead">Exploring how data and technology can help us understand people, improve education, and build better learning experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="heroCta1">Explore my work <span>↗</span></a>
+            <a class="btn btn-ghost" href="#about" data-i18n="heroCta2">Get to know me</a>
+          </div>
+          <div class="hero-meta">
+            <span><i class="status-dot"></i><span data-i18n="heroMeta">Based in Ho Chi Minh City, Vietnam</span></span>
+            <span data-i18n="heroRole">IT Student · Data & EdTech Enthusiast</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract data visualization illustration">
+          <div class="art-label label-top">DATA / PEOPLE / LEARNING</div>
+          <div class="art-panel">
+            <div class="art-panel-head"><span data-i18n="artTitle">Ideas into insights</span><span class="art-dots">•••</span></div>
+            <div class="chart-bars"><i style="height:34%"></i><i style="height:52%"></i><i style="height:43%"></i><i style="height:73%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:70%"></i></div>
+            <div class="chart-foot"><span>01 — 07</span><span data-i18n="artCaption">Observe · Analyse · Improve</span></div>
+          </div>
+          <div class="art-chip chip-one"><span class="chip-icon">✳</span><span>People<br><b>Analytics</b></span></div>
+          <div class="art-chip chip-two"><span class="chip-icon">⌁</span><span>Learning<br><b>Insights</b></span></div>
+          <div class="art-ring"></div>
+          <div class="art-label label-bottom">A CURIOUS MIND, A HUMAN-CENTRED APPROACH</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span data-i18n="scroll">SCROLL TO EXPLORE</span><span class="scroll-line"></span></div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container strip-grid">
+        <p data-i18n="stripText">A space where analytical thinking meets a curiosity about people, education, and technology.</p>
+        <div class="strip-tags"><span>DATA</span><span>EDUCATION</span><span>TECHNOLOGY</span><span>PEOPLE</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="aboutEyebrow">A LITTLE ABOUT ME</span></p>
+          <h2 data-i18n="aboutTitle">Curious about data.<br>Grounded in people.</h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="aboutP1">I'm Minh Thu, an Information Technology student at the University of Science, VNU-HCM, expected to graduate in 2027. My interests sit at the intersection of data, software, education, and human development.</p>
+          <p data-i18n="aboutP2">Alongside my technical studies, tutoring Mathematics and working as a Teaching Assistant have helped me see how differently people learn. These experiences shape the questions I explore: how can we use data and technology to understand needs, support decisions, and make learning more meaningful?</p>
+          <a class="text-link" href="#experience" data-i18n="aboutLink">Explore my journey <span>↗</span></a>
+        </div>
+      </div>
+      <div class="container quick-facts" id="experience">
+        <div class="fact"><strong>2027</strong><span data-i18n="fact1">Expected graduation</span></div>
+        <div class="fact"><strong>IT</strong><span data-i18n="fact2">Information Technology</span></div>
+        <div class="fact"><strong>EdTech</strong><span data-i18n="fact3">A growing area of focus</span></div>
+        <div class="fact"><strong>IELTS 6.5</strong><span data-i18n="fact4">English proficiency (CV)</span></div>
+      </div>
+    </section>
+
+    <section class="section areas-section" id="areas">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="areasEyebrow">WHAT I'M EXPLORING</span></p><h2 data-i18n="areasTitle">Research areas</h2></div>
+          <p data-i18n="areasLead">Four connected perspectives, brought together by one question: how can information and technology create better outcomes for people?</p>
+        </div>
+        <div class="area-grid">
+          <article class="area-card area-dark"><span class="area-number">01 / DATA</span><div class="area-symbol">⌗</div><h3>HR & People Analytics</h3><p data-i18n="area1">Understanding workforce patterns, employee experience, attrition, performance, and people development through data.</p><div class="area-tags"><span>Workforce</span><span>Attrition</span><span>People</span></div></article>
+          <article class="area-card"><span class="area-number">02 / LEARNING</span><div class="area-symbol">↗</div><h3>Education Analytics</h3><p data-i18n="area2">Exploring student progress, learning outcomes, engagement, assessment, and individual learning needs.</p><div class="area-tags"><span>Learning data</span><span>Progress</span><span>Insights</span></div></article>
+          <article class="area-card"><span class="area-number">03 / SYSTEMS</span><div class="area-symbol">▦</div><h3 data-i18n="area3Title">Educational Management</h3><p data-i18n="area3">Looking at education operations, tutor and teacher support, programme evaluation, and data-informed decisions.</p><div class="area-tags"><span>Operations</span><span>Management</span><span>Development</span></div></article>
+          <article class="area-card"><span class="area-number">04 / BUILD</span><div class="area-symbol">⌘</div><h3>EdTech & Software</h3><p data-i18n="area4">Connecting user needs with web technologies, AI-enabled features, and tools that support teaching and learning.</p><div class="area-tags"><span>Product thinking</span><span>Web</span><span>AI</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="projectsEyebrow">SELECTED WORK</span></p><h2 data-i18n="projectsTitle">Projects & practice</h2></div>
+          <p data-i18n="projectsLead">A mix of analytics, software development, and practical exploration. Each project states its current scope honestly.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All work</button>
+          <button class="filter-btn" data-filter="analytics">Analytics</button>
+          <button class="filter-btn" data-filter="software">Software</button>
+          <button class="filter-btn" data-filter="education">Education</button>
+        </div>
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card project-featured" data-category="analytics">
+            <div class="project-visual visual-hr"><div class="visual-top"><span>PEOPLE ANALYTICS</span><span>01</span></div><div class="mini-kpis"><div><b>1,470</b><small>EMPLOYEES</small></div><div><b>16.1%</b><small>ATTRITION</small></div><div><b>294</b><small>HIGH RISK</small></div></div><div class="mini-chart"><i style="height:35%"></i><i style="height:58%"></i><i style="height:45%"></i><i style="height:78%"></i><i style="height:62%"></i><i style="height:90%"></i><i style="height:72%"></i><i style="height:52%"></i></div><span class="visual-caption">HR ANALYTICS / POWER BI</span></div>
+            <div class="project-info"><div class="project-meta"><span>DATA ANALYTICS</span><span data-i18n="statusCompleted">COMPLETED</span></div><h3>HR Analytics — Employee Attrition</h3><p data-i18n="hrDesc">An analytics case study using the IBM HR dataset to explore attrition patterns, workforce risk, and factors associated with employee turnover.</p><div class="stack"><span>Power BI</span><span>Python</span><span>Data Analysis</span></div><a class="text-link" href="hr-analytics.html" data-i18n="hrCaseStudyLink">View full case study ↗</a></div>
+          </article>
+          <article class="project-card" data-category="software">
+            <div class="project-visual visual-code"><div class="code-window"><div class="code-dots">● ● ● <span>BIP70 / NODE.JS</span></div><pre>const payment = {
+  protocol: "BIP70",
+  request: validate(),
+  storage: "SQLite"
+};
+
+await processPayment(payment);</pre></div></div>
+            <div class="project-info"><div class="project-meta"><span>SOFTWARE DEVELOPMENT</span><span data-i18n="statusAcademic">ACADEMIC PROJECT</span></div><h3>BIP70 Payment Protocol System</h3><p data-i18n="bipDesc">Individual JavaScript project implementing payment request processing and a merchant backend, with SQLite integration.</p><div class="stack"><span>JavaScript</span><span>Node.js</span><span>SQLite</span></div><a class="text-link" href="https://github.com/ntmthu22/bip70system" target="_blank" rel="noreferrer">GitHub repository ↗</a></div>
+          </article>
+          <article class="project-card" data-category="software">
+            <div class="project-visual visual-model"><div class="model-cube"><span></span><span></span><span></span></div><div class="model-caption">IMAGE → 3D MODEL</div></div>
+            <div class="project-info"><div class="project-meta"><span>WEB APPLICATION</span><span data-i18n="statusTeam">TEAM PROJECT</span></div><h3>Pic2Model</h3><p data-i18n="picDesc">An image-to-3D web application. My contributions focused on ideation, team coordination, documentation, and testing.</p><div class="stack"><span>HTML/CSS</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div><a class="text-link" href="https://github.com/ntmthu22/Intro2SE-22CLC02-Group01" target="_blank" rel="noreferrer">GitHub repository ↗</a></div>
+          </article>
+          <article class="project-card" data-category="software">
+            <div class="project-visual visual-travel"><div class="route-line"><i></i><i></i><i></i><i></i></div><div class="travel-pin">✦</div><div class="travel-title">AI TRAVEL PLANNER</div></div>
+            <div class="project-info"><div class="project-meta"><span>AI-ASSISTED WEB APP</span><span data-i18n="statusTeam">TEAM PROJECT</span></div><h3>AI Travel Planner</h3><p data-i18n="travelDesc">An academic team project exploring AI-assisted travel planning, API integration, and collaborative development workflows.</p><div class="stack"><span>Node.js</span><span>AI API</span><span>GitHub</span></div><a class="text-link" href="https://github.com/ntmthu22/seminar_26_27" target="_blank" rel="noreferrer">GitHub repository ↗</a></div>
+          </article>
+          <article class="project-card" data-category="education">
+            <div class="project-visual visual-learning"><div class="learning-board"><span>LEARNER PROFILE</span><b>Progress overview</b><div class="progress-row"><i style="width:78%"></i></div><div class="progress-row"><i style="width:54%"></i></div><div class="progress-row"><i style="width:91%"></i></div><small>CONCEPT EXPLORATION</small></div></div>
+            <div class="project-info"><div class="project-meta"><span>PRODUCT RESEARCH</span><span data-i18n="statusConcept">CONCEPT STAGE</span></div><h3>Tutor Management & Learning Analytics</h3><p data-i18n="tutorDesc">Exploring a web platform for tutor administration and learning records. The idea is at concept stage; a student needs survey is planned before requirements are defined.</p><div class="stack"><span>Product Research</span><span>Education</span><span>Web App</span></div><span class="text-note" data-i18n="notBuilt">Research idea — not yet developed</span></div>
+          </article>
+          <article class="project-card" data-category="analytics">
+            <div class="project-visual visual-research"><div class="research-paper"><span>RESEARCH NOTE / 001</span><b>From classroom observations to learning questions</b><div class="paper-lines"></div><small>OBSERVE → ASK → EXPLORE</small></div></div>
+            <div class="project-info"><div class="project-meta"><span>RESEARCH & REFLECTION</span><span data-i18n="statusOngoing">ONGOING</span></div><h3>Learning Needs & Student Progress</h3><p data-i18n="learningDesc">A developing research direction informed by one-to-one Mathematics tutoring and classroom support experience.</p><div class="stack"><span>Learning Needs</span><span>Assessment</span><span>Reflection</span></div><span class="text-note" data-i18n="notPublished">Research direction — notes in progress</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab-section" id="lab">
+      <div class="container lab-grid">
+        <div class="lab-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="labEyebrow">THINKING IN PUBLIC</span></p>
+          <h2 data-i18n="labTitle">The research lab</h2>
+          <p data-i18n="labLead">Not every useful question starts as a project. This is where I collect observations, frame questions, and turn curiosity into structured exploration.</p>
+          <a class="btn btn-primary" href="mailto:work.ntmthu1505@gmail.com?subject=Data%20with%20Thu%20Research" data-i18n="labCta">Discuss a research idea ↗</a>
+        </div>
+        <div class="note-list">
+          <article class="note-item"><span class="note-index">NOTE 001</span><div><h3 data-i18n="note1Title">What can student progress data tell us?</h3><p data-i18n="note1Desc">Questions about assessment records, recurring mistakes, and individual learning needs.</p><span class="note-status" data-i18n="noteDraft">QUESTION / DRAFT</span></div><span class="note-arrow">↗</span></article>
+          <article class="note-item"><span class="note-index">NOTE 002</span><div><h3 data-i18n="note2Title">From classroom needs to EdTech features</h3><p data-i18n="note2Desc">How observation and user research can guide the design of practical learning tools.</p><span class="note-status" data-i18n="noteExploring">EXPLORING</span></div><span class="note-arrow">↗</span></article>
+          <article class="note-item"><span class="note-index">NOTE 003</span><div><h3 data-i18n="note3Title">Understanding people through workforce data</h3><p data-i18n="note3Desc">Reflections on interpreting attrition patterns and communicating analytical findings.</p><span class="note-status" data-i18n="notePublished">PROJECT-BASED REFLECTION</span></div><span class="note-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="journeyEyebrow">EXPERIENCE & LEADERSHIP</span></p><h2 data-i18n="journeyTitle">My journey so far</h2></div><p data-i18n="journeyLead">A combination of technical learning, educational practice, and community involvement.</p></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-date">2026 — NOW</span><div><h3>Teaching Assistant · iSMART</h3><p data-i18n="exp1">Supporting classroom activities, assisting students with learning tasks, and coordinating with teachers.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">2026 — NOW</span><div><h3 data-i18n="exp2Title">Private Mathematics Tutor</h3><p data-i18n="exp2">Providing one-to-one tutoring, adapting explanations, and monitoring student progress.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">2021 — 2024</span><div><h3>Co-founder & Advisor · The Bridge Project</h3><p data-i18n="exp3">Co-founded an education-focused initiative around personal development, self-understanding, and academic and career orientation; later contributed as an advisor.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">2023 — 2027</span><div><h3 data-i18n="exp4Title">B.Sc. in Information Technology</h3><p data-i18n="exp4">University of Science, Vietnam National University, Ho Chi Minh City · Expected graduation 2027.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="contactEyebrow">LET'S CONNECT</span></p><h2 data-i18n="contactTitle">Curious about an idea?<br>Let's explore it.</h2><p data-i18n="contactLead">I'm open to conversations about data, education, software, research, and opportunities to learn and collaborate.</p></div>
+        <div class="contact-links"><a href="mailto:work.ntmthu1505@gmail.com">work.ntmthu1505@gmail.com <span>↗</span></a><a href="https://github.com/ntmthu22" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="#" id="linkedinLink" aria-label="LinkedIn profile">LinkedIn <span>↗</span></a><small data-i18n="linkedinHint">Add your LinkedIn profile URL before publishing.</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="#home">data<span>with</span>thu<span class="brand-dot">.</span></a><p data-i18n="footerText">A personal portfolio & research lab · Built with curiosity.</p><span>© <span id="year"></span> Data with Thu</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
